@@ -1,4 +1,4 @@
-<h1 align="center">Hello 👋, I'm Samira Edarif (سميرة الظريف)</h1>
+<h1 align="center">Hello 👋, I'm Samira Edarif</h1>
 <div align='center'>
   <img src='https://user-images.githubusercontent.com/74038190/236119160-976a0405-caa7-470c-9356-16d43402ea0a.gif' alt='banner' />
 </div>
@@ -9,9 +9,9 @@
   <img src="https://komarev.com/ghpvc/?username=SamiraEdarif&label=Profile%20views&color=0e75b6&style=flat" alt="SamiraEdarif" /> 
 </p>
 
-- 🌱 I’m currently learning **Next.js, TypeScript, State Management (Redux/Zustand)**  
-- 💬 Ask me about **React.js, Tailwind CSS, UI/UX**  
-- 📫 How to reach me **youremail@example.com**
+- 🌱 I’m currently learning **html, CSS , JavaSript , Reacts.js**  
+- 💬 Ask me about **HTML , CSS**  
+- 📫 How to reach me **samiraedarif@gmail.com**
 
 ---
 
@@ -38,20 +38,8 @@
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
   </a>
-  <a href="https://www.typescriptlang.org/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> 
-  </a>
   <a href="https://reactjs.org/" target="_blank"> 
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a>
-  <a href="https://nextjs.org/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg" alt="nextjs" width="40" height="40"/> 
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> 
-  </a>
-  <a href="https://git-scm.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
   </a>
 </p>
 
